@@ -1,5 +1,3 @@
-s
-
 
 # Fullstack Task Manager (MERN)
 
